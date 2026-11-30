@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27T06:15:24-08:00",
-  "session_date": "2026-11-25",
+  "generated_at": "2026-11-30T06:15:30-08:00",
+  "session_date": "2026-11-27",
   "source": "Nasdaq.com historical daily closes; Bitcoin: CoinGecko 24h, checked against CoinMarketCap",
   "note": "pct_change = (close - prev_close) / prev_close * 100. session_date is the expected NYSE session; a stock's error is set unless its closes are that session and the one before. Bitcoin is a rolling 24h change judged by as_of and error. Use a value only when its error is null.",
   "symbols": [
@@ -13,7 +13,7 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/stocks/clsk/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "FLKR",
@@ -24,7 +24,7 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/etf/flkr/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "FTEC",
@@ -35,7 +35,7 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/etf/ftec/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "KTOS",
@@ -46,7 +46,7 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/stocks/ktos/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "NVO",
@@ -57,7 +57,7 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/stocks/nvo/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "OZEM",
@@ -68,7 +68,7 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/etf/ozem/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "UMAC",
@@ -79,7 +79,7 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/stocks/umac/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "AIS",
@@ -90,7 +90,7 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/etf/ais/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "NUCL",
@@ -101,7 +101,7 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/stocks/nucl/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "NVDA",
@@ -112,7 +112,7 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/stocks/nvda/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "RACK",
@@ -123,7 +123,7 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/etf/rack/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "SMCI",
@@ -134,23 +134,23 @@
       "session_date": "2026-11-25",
       "prev_session_date": "2026-11-24",
       "source_url": "https://www.nasdaq.com/market-activity/stocks/smci/historical",
-      "error": null
+      "error": "ValueError: latest close is 2026-11-25, expected session 2026-11-27 (stale data)"
     },
     {
       "symbol": "BTC",
       "name": "Bitcoin (24-hour change)",
-      "close": 61423.0,
+      "close": 58998.0,
       "prev_close": null,
-      "pct_change": 1.02,
+      "pct_change": -0.97,
       "session_date": null,
       "window": "24h",
-      "as_of": "2026-11-27T06:15:13-08:00",
+      "as_of": "2026-11-30T06:15:15-08:00",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
       "cross_check": {
         "source": "CoinMarketCap",
         "source_url": "https://coinmarketcap.com/currencies/bitcoin/",
-        "pct_change": 0.81,
-        "difference_points": 0.21,
+        "pct_change": -1.02,
+        "difference_points": 0.05,
         "agree": true
       },
       "error": null
